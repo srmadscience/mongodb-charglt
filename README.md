@@ -42,6 +42,7 @@ Documents written by versions before epoch ms dates can't be read - delete and r
 
 * [aerospike-charglt](https://github.com/srmadscience/aerospike-charglt)
 * [lakebase-charglt](https://github.com/srmadscience/lakebase-charglt)
+* [mariadb-charglt](https://github.com/srmadscience/mariadb-charglt)
 * [mysql-charglt](https://github.com/srmadscience/mysql-charglt)
 * [oracle-charglt](https://github.com/srmadscience/oracle-charglt)
 * [postgres-charglt](https://github.com/srmadscience/postgres-charglt)
