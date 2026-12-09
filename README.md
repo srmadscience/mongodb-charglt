@@ -38,6 +38,12 @@ Build with `mvn package`, then run, with `target/classes` and the dependencies o
 
 Documents written by versions before epoch ms dates can't be read - delete and recreate the users.
 
+## Tests
+
+`UserTableTest` checks the logic in `UserTable` that the benchmarks run inside each read-modify-write:
+adding credit, reporting usage, spotting a repeated transaction and clearing old ones. It works on
+documents in memory, so it doesn't need MongoDB. `mvn test` runs it, and so does `mvn package`.
+
 ## See Also:
 
 * [aerospike-charglt](https://github.com/srmadscience/aerospike-charglt)
